@@ -1,14 +1,19 @@
-# 📂 Classificação de Pessoas por Idade
+# 🗃️ Classificação de Pessoas por Idade
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+## 📋 Sobre o projeto
 
 Projeto desenvolvido em **Python** com foco em fundamentos da linguagem, organização de código e uso de **banco de dados SQLite**.
 
 A aplicação processa somente arquivos de texto dentro de um diretório contendo nomes e idades, classifica as pessoas por faixa etária e armazena os dados em um banco de dados local.
 
-Este projeto faz parte do meu portfólio para, demonstrando lógica de programação, modularização e operações básicas de banco de dados.
+Este projeto faz parte do meu portfólio e demonstra lógica de programação, modularização e operações básicas de banco de dados.
 
 ---
 
-## 🚀 Funcionalidades
+## ✨ Funcionalidades
 
 - Leitura de arquivos `.txt` contendo nome e idade
 - Classificação das pessoas em:
@@ -25,7 +30,7 @@ Este projeto faz parte do meu portfólio para, demonstrando lógica de programa�
 
 ---
 
-## 🧱 Estrutura do Projeto
+## 🗂️ Estrutura do projeto
 
 ```text
 ├── entradas/
@@ -36,38 +41,22 @@ Este projeto faz parte do meu portfólio para, demonstrando lógica de programa�
 ├── repositorio.py
 ├── main.py
 └── pessoas.db
+```
 
-🛠️ Tecnologias Utilizadas
+## 🚀 Como executar
 
-Python 3
+Coloque os arquivos de texto em `entradas/` e, a partir da raiz do projeto, execute o programa com Python 3.
 
-SQLite
+```bash
+python main.py
+```
 
-SQL básico
+A aplicação usa o módulo `sqlite3` da biblioteca padrão para persistir os registros em `pessoas.db`.
 
-Programação modular
+## 👨‍💻 Desenvolvedor
 
-Tratamento de exceções (try/except)
+**Cleverson dos Passos**
 
-🎯 Objetivo do Projeto
-
-Este projeto tem como objetivo praticar e demonstrar:
-
-Fundamentos de Python
-
-Leitura e manipulação de arquivos
-
-Uso de banco de dados SQLite
-
-Operações CRUD
-
-Organização e modularização de código
-
-Boas práticas de programação
-
-👤 Autor
-
-Cleverson Passos
-Estudante de ADS
-Projeto desenvolvido para estudo e composição de portfólio profissional em Python.
-
+[![GitHub](https://img.shields.io/badge/GitHub-Cleverson10C-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cleverson10C)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-www.cleversondev.com.br-0F766E?style=for-the-badge)](https://www.cleversondev.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cleverson%20dos%20Passos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cleverson-dos-passos/)
