@@ -5,11 +5,16 @@
 
 ## 📋 Sobre o projeto
 
-Projeto desenvolvido em **Python** com foco em fundamentos da linguagem, organização de código e uso de **banco de dados SQLite**.
+A **Classificação de Pessoas por Idade** é um projeto de estudo que importa cadastros simples de arquivos de texto e organiza os registros entre maiores e menores de idade.
 
-A aplicação processa somente arquivos de texto dentro de um diretório contendo nomes e idades, classifica as pessoas por faixa etária e armazena os dados em um banco de dados local.
+### Como funciona na prática
 
-Este projeto faz parte do meu portfólio e demonstra lógica de programação, modularização e operações básicas de banco de dados.
+1. Coloque os arquivos `.txt` em `entradas/`, com nome e idade separados por vírgula em cada linha. O programa informa quando encontra uma linha inválida.
+2. No menu, importe os registros, liste cada faixa etária, atualize idades ou exclua cadastros. Ao atualizar a idade, o programa também atualiza a classificação.
+
+### Como o projeto é construído
+
+Os módulos em Python separam leitura, classificação e persistência. Os registros são armazenados em um banco SQLite local.
 
 ---
 
