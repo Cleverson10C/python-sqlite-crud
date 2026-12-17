@@ -38,14 +38,18 @@ Os módulos em Python separam leitura, classificação e persistência. Os regis
 ## 🗂️ Estrutura do projeto
 
 ```text
-├── entradas/
-│   └── pessoas.txt
-├── database.py
-├── ler_arquivo.py
-├── classifica_idades.py
-├── repositorio.py
-├── main.py
-└── pessoas.db
+python-sqlite-crud/
+├── entradas/             # Arquivos de entrada para a importação
+│   ├── pessoas1.txt      # Exemplo de registros com nome e idade
+│   ├── pessoas2.txt      # Segunda lista de exemplo
+│   └── pessoas3.txt      # Terceira lista de exemplo
+├── ler_arquivo.py        # Lê os arquivos de texto e trata linhas inválidas
+├── classifica_idades.py  # Classifica as pessoas por faixa etária
+├── database.py           # Cria a tabela e abre conexões com o SQLite
+├── repositorio.py        # Insere, consulta, atualiza e exclui registros
+├── main.py               # Coordena a importação e exibe o menu do terminal
+├── pessoas.db            # Banco SQLite criado localmente durante a execução
+└── README.md             # Documentação do projeto
 ```
 
 ## 🚀 Como executar
